@@ -1,0 +1,133 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#19191B]">
+    <header>
+      <section class="max-w-300 mx-auto flex justify-between items-center p-5">
+        <div class="flex items-center gap-4">
+          <img src="./images/logo.png" alt="logo" />
+          <span class="font-[Montserrat] font-bold text-xl text-white"
+            >Enver</span
+          >
+        </div>
+
+        <nav class="hidden md:block">
+          <ul
+            class="flex items-center gap-4 font-[Nunito_Sans] text-[#FFFFFFB2]"
+          >
+            <li>
+              <a href="" class="text-[#5454D4] hover:text-[#5454D4]">Home</a>
+            </li>
+            <li><a href="" class="hover:text-[#5454D4]">Services</a></li>
+            <li><a href="" class="hover:text-[#5454D4]">Our Project</a></li>
+            <li><a href="" class="hover:text-[#5454D4]">About Us</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <button
+            class="px-5 py-2 rounded-sm border border-white text-white hidden md:block"
+          >
+            Contact Us
+          </button>
+
+          <label for="menu-icon" class="md:hidden">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M19.0001 7H5.00012"
+                stroke-width="2.01111"
+                stroke-linecap="round"
+                stroke="white"
+              />
+              <path
+                d="M19.0001 12H9.00012"
+                stroke-width="2.01111"
+                stroke-linecap="round"
+                stroke="white"
+              />
+              <path
+                d="M19.0001 17H13.0001"
+                stroke-width="2.01111"
+                stroke-linecap="round"
+                stroke="white"
+              />
+            </svg>
+          </label>
+        </div>
+      </section>
+
+      <input type="checkbox" id="menu-icon" class="peer" hidden />
+      <nav
+        class="hidden px-5 pb-5 border-b border-[#ffffff45] peer-checked:block"
+      >
+        <ul class="flex flex-col gap-4 font-[Nunito_Sans] text-[#FFFFFFB2]">
+          <li>
+            <a href="" class="text-[#5454D4] hover:text-[#5454D4]">Home</a>
+          </li>
+          <li><a href="" class="hover:text-[#5454D4]">Services</a></li>
+          <li><a href="" class="hover:text-[#5454D4]">Our Project</a></li>
+          <li><a href="" class="hover:text-[#5454D4]">About Us</a></li>
+        </ul>
+
+        <button
+          class="mt-4 px-5 py-2 rounded-sm border border-white text-white w-full"
+        >
+          Contact Us
+        </button>
+      </nav>
+    </header>
+
+    <section>
+      <div
+        class="max-w-300 mx-auto p-10 flex flex-col md:flex-row items-center justify-between text-white min-h-[80vh]"
+      >
+        <div class="flex-1 flex flex-col gap-5">
+          <h1 class="font-bold text-[70px] leading-21 font-[Montserrat]">
+            Build Your Awesome Platform
+          </h1>
+          <p class="text-xl text-[#FFFFFFB2]">
+            Enver studio is a digital studio that offers several services such
+            as UI/UX Design to developers, we will provide the best service for
+            those of you who use our services.
+          </p>
+          <button
+            class="bg-[#5454D4] rounded-sm px-6 py-3 w-fit flex items-center gap-2"
+          >
+            <span>Our Services</span
+            ><svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M8 7C8 6.44772 8.44772 6 9 6L17 6C17.5523 6 18 6.44772 18 7V15C18 15.5523 17.5523 16 17 16C16.4477 16 16 15.5523 16 15V9.41421L7.70711 17.7071C7.31658 18.0976 6.68342 18.0976 6.29289 17.7071C5.90237 17.3166 5.90237 16.6834 6.29289 16.2929L14.5858 8L9 8C8.44772 8 8 7.55228 8 7Z"
+                fill="white"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="flex-1">
+          <img src="./images/heroImg.png" alt="" class="w-full" />
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
